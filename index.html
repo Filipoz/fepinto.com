@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Felipe Pinto</title>
+<meta name="description" content="Felipe Pinto — fundador da Klauvi, plataforma de procurement com IA nativa para compras corporativas.">
+<meta property="og:title" content="Felipe Pinto">
+<meta property="og:description" content="Fundador da Klauvi. Founding team da Pagar.me, Stone e Loft.">
+<meta property="og:image" content="https://fepinto.com/felipe.png">
+<meta property="og:url" content="https://fepinto.com/">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://fepinto.com/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23161514'/><text x='50%' y='54%' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='30' fill='%23f4f2ee'>fp</text></svg>">
+<style>
+  :root {
+    --bg: #f4f2ee;
+    --ink: #161514;
+    --muted: #6b6762;
+    --line: #dcd8d1;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: ui-sans-serif, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #141312; --ink: #eeebe6; --muted: #9a958e; --line: #2c2a27; }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    min-height: 100svh;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.6 var(--sans);
+    -webkit-font-smoothing: antialiased;
+    display: flex;
+    flex-direction: column;
+  }
+  main {
+    flex: 1;
+    width: 100%;
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 72px 32px 40px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    gap: 64px;
+    align-items: end;
+  }
+  .photo {
+    position: relative;
+    align-self: stretch;
+    display: flex;
+    align-items: flex-end;
+    border-bottom: 1px solid var(--line);
+  }
+  .photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 440px;
+    margin: 0 auto;
+  }
+  .text { padding-bottom: 8px; }
+  .lang {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 48px;
+    font-size: 13px;
+    letter-spacing: .06em;
+  }
+  .lang button {
+    font: inherit;
+    color: var(--muted);
+    background: none;
+    border: 0;
+    padding: 4px 6px;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+  .lang button[aria-pressed="true"] { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+  .lang button:focus-visible, a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+  h1 {
+    font: 400 clamp(44px, 6.4vw, 72px)/1.02 var(--serif);
+    letter-spacing: -0.02em;
+    margin: 0 0 16px;
+  }
+  .role {
+    font-size: 15px;
+    color: var(--muted);
+    margin: 0 0 36px;
+    letter-spacing: .01em;
+  }
+  .role a { color: var(--ink); }
+  .bio p { margin: 0 0 1em; max-width: 34em; }
+  .bio a, .role a { text-decoration-color: var(--line); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  .bio a:hover, .role a:hover { text-decoration-color: currentColor; }
+  a { color: inherit; }
+  .links {
+    list-style: none;
+    padding: 24px 0 0;
+    margin: 28px 0 0;
+    border-top: 1px solid var(--line);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 28px;
+    font-size: 15px;
+  }
+  .links a {
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .links a::after { content: "↗"; color: var(--muted); font-size: 13px; transition: transform .15s ease; }
+  .links a:hover::after { transform: translate(2px, -2px); color: var(--ink); }
+  footer {
+    max-width: 1040px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 32px 32px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  [data-lang] { display: none; }
+  html[lang="pt-BR"] [data-lang="pt"], html[lang="en"] [data-lang="en"] { display: revert; }
+  @media (max-width: 760px) {
+    main { grid-template-columns: 1fr; gap: 32px; padding: 32px 24px 24px; }
+    .photo { order: 2; }
+    .photo img { max-width: 340px; }
+    .lang { margin-bottom: 32px; }
+    footer { padding: 0 24px 24px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="photo">
+    <picture>
+      <source srcset="felipe.webp" type="image/webp">
+      <img src="felipe.png" width="720" height="730" alt="Felipe Pinto">
+    </picture>
+  </div>
+
+  <div class="text">
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-set="pt-BR" aria-pressed="true">PT</button>
+      <button type="button" data-set="en" aria-pressed="false">EN</button>
+    </div>
+
+    <h1>Felipe Pinto</h1>
+
+    <p class="role" data-lang="pt">Fundador da <a href="https://klauvi.com">Klauvi</a></p>
+    <p class="role" data-lang="en">Founder of <a href="https://klauvi.com">Klauvi</a></p>
+
+    <div class="bio" data-lang="pt">
+      <p>A <a href="https://klauvi.com">Klauvi</a> é uma plataforma de procurement com IA nativa para compras corporativas.</p>
+      <p>Formado em engenharia aeronáutica pela USP, passou brevemente pela indústria na Airbus antes de seguir carreira em fintechs. Nos últimos 10 anos, fez parte do founding team da Pagar.me, da Stone e da Loft.</p>
+    </div>
+    <div class="bio" data-lang="en">
+      <p><a href="https://klauvi.com">Klauvi</a> is an AI-native procurement platform for corporate purchasing.</p>
+      <p>An aeronautical engineer from the University of São Paulo, he spent a short time in industry at Airbus before moving into fintech. Over the past 10 years he was part of the founding teams at Pagar.me, Stone and Loft.</p>
+    </div>
+
+    <ul class="links">
+      <li><a href="https://www.linkedin.com/in/felipespinto/" rel="me">LinkedIn</a></li>
+      <li><a href="https://github.com/Filipoz" rel="me">GitHub</a></li>
+      <li><a href="https://klauvi.com">Klauvi</a></li>
+    </ul>
+  </div>
+</main>
+<footer>© 2026 Felipe Pinto</footer>
+<script>
+  (function () {
+    var root = document.documentElement;
+    var buttons = document.querySelectorAll('.lang button');
+    function set(lang) {
+      root.lang = lang;
+      buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.set === lang)); });
+      try { localStorage.setItem('lang', lang); } catch (e) {}
+    }
+    buttons.forEach(function (b) { b.addEventListener('click', function () { set(b.dataset.set); }); });
+    var saved = null;
+    try { saved = localStorage.getItem('lang'); } catch (e) {}
+    if (saved) set(saved);
+    else if (!/^pt/i.test(navigator.language || '')) set('en');
+  })();
+</script>
+</body>
+</html>
